@@ -1,0 +1,60 @@
+# Arktelon Engineering
+
+> Arktelon; makine tasarımı, elektronik, gömülü yazılım, 3B baskı ve 3B tarama hizmetleri veren bir mühendislik firmasıdır. Ana ürünü masaüstü plastik enjeksiyon makinesidir. Merkezi GTÜ Teknopark, Gebze / Kocaeli, Türkiye.
+
+Teklif ve iletişim: info@arktelon.com ya da https://arktelon.com/#iletisim
+
+## Hizmetler
+
+- **Makine tasarımı:** Konveyör hatları, makaslı platformlar, öğütme ve dozajlama makineleri, helezon sistemleri, şase ve hareket sistemleri.
+- **Elektronik ve gömülü yazılım:** Kontrol kartları, motor sürücüler, güç elektroniği, gömülü yazılım, dokunmatik ekran arayüzleri, IoT bağlantısı.
+- **Ürün geliştirme:** Koku ve aroma cihazları, fanlar, gövde, kutu ve kapak tasarımları; plastik enjeksiyona ve sac imalata uygun detaylandırma.
+- **Mekatronik ve robotik:** Hareketli hedef sistemleri, çizim robotları, bakım robotları, özel otomasyon.
+- **Sensör ve ölçüm sistemleri:** Tork, rüzgâr, sıcaklık ve ağırlık ölçümü; sahada veri toplama.
+- **Isı pompası ve termal sistemler:** Isı pompalı sistem tasarımları, güneş kolektörleri, ısıtma ve soğutma, ısı transferi hesapları.
+- **Dikey tarım sistemleri:** Dikey sera sistemleri ve ev tipi dikey yetiştirme kabinleri.
+- **Mühendislik analizi ve raporlama:** Tork ve mukavemet hesapları, teknik değerlendirme raporları.
+- **3B baskı ve 3B tarama:** Minyatür makine ve tesis modelleri, kesit modeller, özel hediyelikler, 3B tarama.
+
+## Masaüstü plastik enjeksiyon makinesi
+
+Reçine ve metal kalıplarla çalışacak şekilde tasarlandı; 100 ile 1.000 adet arası üretimi hedefliyor. Değerler prototip aşamasındaki tasarım hedefleridir.
+
+- Kalıp kapama kuvveti: 18 ton
+- Enjeksiyon hacmi: 100 cm³
+- En yüksek güç: 2.400 W, 220 V
+- En yüksek sıcaklık: 350 °C
+- Kalıp boyutu: 240 × 340 × 200 mm
+- Malzemeler: ABS, PLA, PETG, PP, PS, TPE
+- Dış ölçüler: 1200 × 400 × 400 mm
+- Ağırlık: 180 kg
+
+## Sık sorulan sorular
+
+### Arktelon hangi hizmetleri veriyor?
+
+Makine tasarımı, elektronik ve gömülü yazılım, ürün geliştirme, mekatronik ve robotik, sensör ve ölçüm sistemleri, ısı pompası ve termal sistemler, dikey tarım sistemleri, mühendislik analizi, 3B baskı ve 3B tarama hizmetleri veriyor.
+
+### Masaüstü plastik enjeksiyon makinesinin özellikleri neler?
+
+18 ton kalıp kapama kuvveti, 100 cm³ enjeksiyon hacmi, 220 V beslemede en fazla 2.400 W güç ve 350 °C en yüksek sıcaklık. Kalıp boyutu 240 × 340 × 200 mm. Değerler prototip aşamasındaki tasarım hedefleridir.
+
+### Makine hangi kalıplarla ve malzemelerle çalışır?
+
+Reçine ve metal kalıplarla çalışacak şekilde tasarlandı ve 100 ile 1.000 adet arası üretimi hedefliyor. ABS, PLA, PETG, PP, PS ve TPE malzemeler için tasarlandı.
+
+### 3B baskı ve 3B tarama hizmeti nasıl işliyor?
+
+Çizim, teknik veri veya fotoğrafla başlıyoruz; çizim yoksa parçayı 3B tarıyoruz. Teknik ön incelemeden güvenli teslimata dokuz adımda minyatür, kesit ve hareketli modeller üretiyoruz.
+
+### Arktelon nerede?
+
+GTÜ Teknopark No: 29, Gebze / Kocaeli adresinde.
+
+### Arktelon’dan nasıl teklif alırım?
+
+Projenizi anlatan bir eskiz, fotoğraf ya da birkaç cümleyi info@arktelon.com adresine gönderin ya da arktelon.com sayfasındaki iletişim bölümünü kullanın.
+
+## Sayfalar
+
+- [Ana sayfa](https://arktelon.com/): Hizmetler, enjeksiyon makinesi, çalışmalar, 3B baskı ve iletişim
