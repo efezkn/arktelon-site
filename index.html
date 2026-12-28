@@ -2,6 +2,8 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#0F141C">
+<meta name="color-scheme" content="dark">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arktelon Engineering | Makine, elektronik ve yazılım mühendisliği</title>
 <meta name="description" content="Arktelon; makine tasarımı, elektronik, gömülü yazılım, 3B baskı ve 3B tarama hizmetleri veren bir mühendislik firmasıdır. Ana ürünümüz masaüstü plastik enjeksiyon makinesidir.">
@@ -267,122 +269,74 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Manrope,system-ui,sans-serif;background:#F3F4F6;color:#0D1321;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;background:#0F141C;color:#E9EDF3;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+*,*::before,*::after{box-sizing:border-box}
 a{color:inherit;text-decoration:none}
-a:focus-visible,summary:focus-visible{outline:3px solid #FFB020;outline-offset:-3px}
+a:focus-visible{outline:2px solid #8FB3FF;outline-offset:3px}
 h1,h2,h3,p,dl,dd,figure,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
-h1,h2,h3,.dsp{font-family:Outfit,sans-serif;font-weight:400;letter-spacing:-0.025em}
-strong,b{font-weight:500}
-.wrap{max-width:1200px;margin:0 auto;padding-left:28px;padding-right:28px}
-.cut{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
-.cutimg{clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,44px 100%,0 calc(100% - 44px))}
-.btn{display:inline-block;padding:14px 24px;font-family:Outfit,sans-serif;font-weight:500;font-size:15.5px;transition:transform .2s,background .2s}
-.btn:hover{transform:translate(3px,-3px)}
-.b1{background:#2259E8;color:#FFFFFF}.b1:hover{background:#1946C4}
-.b2{background:#0D1321;color:#FFFFFF}.b3{background:#FFFFFF;color:#0D1321}
-.top{position:sticky;top:0;z-index:20;background:rgba(243,244,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid #D0D5DD}
-.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px}
-.nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;font-size:14.5px;font-weight:500}
-.nav a{padding:14px 0;border-bottom:2px solid transparent}.nav a:hover{border-bottom-color:#2D6BFF}
-.nav .btn{padding:9px 16px;font-size:14.5px;border:0;margin:6px 0}
-.hero{position:relative;overflow:hidden}
-.h1{font-size:clamp(34px,4.8vw,68px);line-height:1.05;max-width:860px}
-.h2{font-size:clamp(26px,3.1vw,42px);line-height:1.1}
-.lead{font-size:clamp(16px,1.3vw,18px);line-height:1.65;max-width:540px}
-.bars{position:absolute;right:-40px;bottom:-30px;display:flex;gap:22px;transform:skewX(-32deg);pointer-events:none}
-.bars i{display:block;width:26px;height:300px;background:#2D6BFF}.bars i:nth-child(2){height:240px;align-self:flex-end;background:#14213D}.bars i:nth-child(3){height:170px;align-self:flex-end;background:#FFB020}
-.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 40px;border-top:1px solid #0D1321}
-.tri div{padding:20px 0;display:flex;flex-direction:column;gap:6px}.tri strong{font-family:Outfit,sans-serif;font-size:19px}.tri span{font-size:15px;line-height:1.5;color:#3E4658}
-.slant{clip-path:polygon(0 56px,100% 0,100% 100%,0 100%);margin-top:-56px;padding-top:56px}
-.ink{background:#0D1321;color:#F3F4F6}
-.stage{position:relative;overflow:hidden;background:#14213D}
-.stage img{display:block;width:100%;aspect-ratio:16/8;object-fit:cover}
-.plate{display:none;position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(118deg,#1B2A4D 0 26px,#14213D 26px 52px)}
-.pl{left:0;border-right:3px solid #2D6BFF}.pr{right:0;border-left:3px solid #2D6BFF}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:#2B3550}
-.nums div{background:#0D1321;padding:26px 22px;display:flex;flex-direction:column;gap:6px}
-.nums b{font-family:Outfit,sans-serif;font-size:clamp(26px,2.8vw,38px);font-weight:400;color:#FFFFFF}.nums b em{font-style:normal;color:#6FA0FF;font-size:.55em;margin-left:6px}
-.nums span{font-size:14px;color:#AEB6C6}
-.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 56px}
-.specs div{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid #2B3550;font-size:15px}
-.specs dt{color:#AEB6C6}.specs dd{text-align:right;font-weight:500}
-.acc details{border-top:1px solid #0D1321}.acc details:last-child{border-bottom:1px solid #0D1321}
-.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0;font-family:Outfit,sans-serif;font-weight:400;font-size:clamp(20px,2.2vw,28px);line-height:1.15;transition:color .2s,padding .25s}
-.acc summary::-webkit-details-marker{display:none}
-.acc summary:hover{color:#2D6BFF;padding-left:14px}
-.acc summary::after{content:"";flex:0 0 18px;height:18px;background:linear-gradient(#0D1321,#0D1321) center/100% 2px no-repeat,linear-gradient(#0D1321,#0D1321) center/2px 100% no-repeat;transition:transform .3s}
-.acc details[open] summary{color:#2D6BFF}.acc details[open] summary::after{transform:rotate(45deg)}
-.body{display:flex;flex-wrap:wrap;gap:28px 48px;padding:4px 0 36px;align-items:flex-start}
-.body p{flex:1 1 320px;font-size:16px;line-height:1.65;color:#3E4658;max-width:520px}
-.body img{flex:1 1 380px;min-width:0;width:100%;max-width:560px;aspect-ratio:16/10;object-fit:cover;display:block}
-.acc summary{flex-wrap:wrap;gap:16px 24px}
-.st{flex:1 1 0;min-width:0}
-.ic{flex:1 0 100%;order:1;display:flex;flex-wrap:wrap;gap:10px;font-family:Manrope,system-ui,sans-serif;font-size:15px;font-weight:600;line-height:1.3;letter-spacing:0;color:#0D1321}
-.ic span{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#FFFFFF;border:1px solid #C3C9D4}
-.ic svg{flex:0 0 24px;width:24px;height:24px;fill:none;stroke:#2259E8;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.steel{background:#DFE3E9}
-.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px}
-.works figure:nth-child(even){margin-top:96px}
-.works img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.works figcaption{padding-top:14px;font-size:15.5px;line-height:1.5;color:#3E4658}.works strong{display:block;font-family:Outfit,sans-serif;font-size:20px;color:#0D1321}
-.white{background:#FFFFFF}
-.offer{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 36px}
-.offer li{border-top:2px solid #2D6BFF;padding:18px 0 26px;display:flex;flex-direction:column;gap:6px}.offer strong{font-family:Outfit,sans-serif;font-size:18px}.offer span{font-size:15px;line-height:1.5;color:#3E4658}
-.two{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
-.stick{flex:1 1 300px;position:sticky;top:96px}
-.line{flex:2 1 480px;min-width:0;position:relative;padding-left:44px}
-.line::before,.line::after{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:4px;background:#DFE3E9}
-.line::after{background:#2D6BFF;transform-origin:top}
-.line li{position:relative;padding:0 0 34px;display:flex;flex-direction:column;gap:6px}
-.line li::before{content:"";position:absolute;left:-42px;top:5px;width:20px;height:20px;background:#0D1321;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
-.line b{font-family:Outfit,sans-serif;font-size:19px}.line b i{font-style:normal;color:#2D6BFF;margin-right:12px}
-.line span{font-size:15px;line-height:1.55;color:#3E4658;max-width:560px}
-.navy{background:#14213D;color:#FFFFFF}
-.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.flow li{background:#1E2F57;padding:30px 44px 30px 52px;display:flex;flex-direction:column;gap:8px;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%,28px 50%)}
-.flow li:first-child{clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%);padding-left:30px}
-.flow li:last-child{background:#2259E8}
-.flow b{font-family:Outfit,sans-serif;font-size:19px}.flow span{font-size:14.5px;line-height:1.5;color:#D5DCEA}.flow li:last-child span{color:#FFFFFF}
-.blue{background:#2259E8;color:#FFFFFF}
-.mail{font-family:Outfit,sans-serif;font-weight:400;font-size:clamp(24px,4vw,54px);line-height:1.1;border-bottom:2px solid #FFB020;padding-bottom:8px;display:inline-block;transition:border-color .2s,transform .2s}.mail:hover{border-color:#FFFFFF;transform:translateX(8px)}
-@media (max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}.works{grid-template-columns:minmax(0,1fr)}.works figure:nth-child(even){margin-top:0}.stick{position:static}.bars{opacity:.35}}
-@keyframes rise{from{opacity:0;transform:translateY(34px)}}
-@keyframes wipe{from{clip-path:polygon(0 0,0 0,0 0,0 100%,0 100%,0 100%)}}
-@keyframes openL{to{transform:translateX(-101%)}}@keyframes openR{to{transform:translateX(101%)}}
-@keyframes fill{from{transform:scaleY(0)}}
-@keyframes drift{from{transform:skewX(-32deg) translateY(120px)}}
-.rv.in{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0ms)}
-img.rv.in{animation-name:wipe;animation-duration:1s}
-@supports (animation-timeline:view()){
-.plate{display:block;animation:linear both;animation-timeline:view();animation-range:entry 55% cover 48%}
-.pl{animation-name:openL}.pr{animation-name:openR}
-.line::after{animation:fill linear both;animation-timeline:view();animation-range:entry 30% cover 70%}
-.bars{animation:drift linear both;animation-timeline:view();animation-range:exit-crossing 0% exit 100%;animation-direction:reverse}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv.in,.line::after,.bars{animation:none}.plate{display:none}.btn,.mail,.acc summary{transition:none}}
-.acc details[open] summary{color:#0D1321}
-.acc summary:hover{color:#2D6BFF}
-.item{border-top:1px solid #0D1321}.item:last-child{border-bottom:1px solid #0D1321}
-.head{display:flex;flex-wrap:wrap;gap:16px 24px;padding:22px 0 18px}
-.head .st{flex:1 0 100%;font-size:clamp(20px,2.2vw,28px);line-height:1.15;color:#0D1321}
-.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 56px}
-.faq>div{border-top:1px solid #0D1321;padding:22px 0 30px;display:flex;flex-direction:column;gap:10px}
-.faq h3{font-size:20px;line-height:1.25}
-.faq p{font-size:15.5px;line-height:1.65;color:#3E4658;max-width:560px}
-.neo{background:#161D2E;color:#EEF1F7}
-.neo .acc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(460px,100%),1fr));gap:34px}
-.neo .item,.neo .item:last-child{border:0;border-radius:8px;background:#161D2E;box-shadow:12px 12px 26px #0A0F1A,-9px -9px 22px #222C43;padding:10px 32px 14px;display:flex;flex-direction:column}
-.neo .head{padding:22px 0 20px;gap:18px 24px}
-.neo .head .st{color:#F5F7FB}
-.neo .ic{gap:12px;color:#D5DBE8;font-weight:500}
-.neo .ic span{background:#161D2E;border:0;border-radius:5px;padding:11px 16px;box-shadow:inset 4px 4px 8px #0A0F1A,inset -3px -3px 7px #222C43}
-.neo .ic svg{stroke:#6FA0FF}
-.neo .body{padding:6px 0 22px;gap:24px}
-.neo .body p{color:#AEB6C6;flex:1 1 100%;max-width:none}
-.neo .body img{flex:1 1 100%;max-width:none;box-shadow:6px 6px 16px #0A0F1A}
+h1,h2,h3{font-weight:500;letter-spacing:-0.015em;color:#F4F6FA}
+img{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+.sec{padding-top:96px;padding-bottom:96px;border-top:1px solid #1F2836}
+.alt{background:#121823}
+.hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 56px;margin-bottom:48px}
+.hd h2{flex:1 1 380px;font-size:clamp(26px,3vw,38px);line-height:1.15}
+.hd p{flex:1 1 380px;max-width:520px;color:#A3ADBD;font-size:17px}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:500;font-size:15.5px;line-height:1.2;transition:background .2s,border-color .2s}
+.b1{background:#3A6AD8;color:#FFFFFF}.b1:hover{background:#4878E6}
+.b2{border:1px solid #3A4558;color:#E9EDF3}.b2:hover{border-color:#8FB3FF}
+.top{position:sticky;top:0;z-index:20;background:rgba(15,20,28,.94);backdrop-filter:blur(8px);border-bottom:1px solid #1F2836}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;min-height:64px}
+.nav{display:flex;align-items:center;gap:26px;font-size:15px;color:#C4CCD8}
+.nav a:not(.btn){padding:12px 0}.nav a:not(.btn):hover{color:#FFFFFF}
+.nav .btn{padding:10px 16px;font-size:14.5px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center;padding-top:80px;padding-bottom:88px}
+.hero h1{font-size:clamp(32px,4.2vw,54px);line-height:1.1}
+.hero p{color:#A3ADBD;font-size:18px;max-width:500px;margin-top:22px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.shot{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #263042;object-fit:cover}
+.panel{background:#151B26;border:1px solid #263042;border-radius:6px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.nums div{padding:22px}.nums b{display:block;font-weight:500;font-size:clamp(24px,2.6vw,34px);line-height:1.1;color:#F4F6FA}
+.nums b em{font-style:normal;font-size:.55em;color:#8FB3FF;margin-left:6px}.nums span{display:block;margin-top:8px;font-size:14.5px;color:#A3ADBD}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:24px;padding:8px 24px}
+.specs div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid #222B3A;font-size:15px}
+.specs dt{color:#A3ADBD}.specs dd{text-align:right;color:#E9EDF3}
+.note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px;font-size:14.5px;color:#8E99AB}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.svc{padding:28px;display:flex;flex-direction:column;gap:14px}
+.svc h3{font-size:20px;line-height:1.25}
+.svc p{color:#A3ADBD;font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:auto;padding-top:18px;border-top:1px solid #222B3A;font-size:14.5px;color:#C4CCD8}
+.tags li{display:flex;align-items:center;gap:8px}
+.tags svg{flex:0 0 18px;width:18px;height:18px;fill:none;stroke:#8FB3FF;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.work img{aspect-ratio:4/3}
+.work figcaption{padding-top:14px;font-size:15px;color:#A3ADBD}.work strong{display:block;font-weight:500;font-size:17px;color:#F4F6FA}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;margin-bottom:40px}
+.list li{padding:14px 0;border-bottom:1px solid #222B3A;color:#A3ADBD;font-size:15.5px}.list li:first-child{border-top:1px solid #222B3A}
+.list strong{color:#F4F6FA;font-weight:500;margin-right:8px}
+.step{padding:22px}
+.step i{display:block;font-style:normal;font-size:14px;font-weight:500;color:#8FB3FF;margin-bottom:8px}
+.step b{display:block;font-weight:500;font-size:17px;color:#F4F6FA;line-height:1.3}
+.step span{display:block;margin-top:6px;font-size:14.5px;color:#A3ADBD}
+.sub{font-size:20px;margin:48px 0 20px}
+.faq div{padding:24px 26px}.faq h3{font-size:17.5px;line-height:1.35}.faq p{margin-top:8px;color:#A3ADBD;font-size:15px}
+.cta{padding:48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.cta h2{font-size:clamp(26px,3vw,38px);line-height:1.15}.cta p{color:#A3ADBD;margin-top:10px;font-size:17px;max-width:520px}
+.cta address{font-style:normal;color:#A3ADBD;font-size:15px;margin-top:14px}
+.foot{border-top:1px solid #1F2836;padding:24px 0;font-size:14px;color:#8E99AB}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+@media (max-width:960px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.hero,.split{grid-template-columns:minmax(0,1fr);gap:36px}}
+@media (max-width:720px){.sec{padding-top:64px;padding-bottom:64px}.hd{margin-bottom:32px}.grid2,.grid3,.grid4,.specs{grid-template-columns:minmax(0,1fr)}.hero{padding-top:48px;padding-bottom:56px}.bar{flex-wrap:wrap;padding-top:8px;padding-bottom:4px}.nav{width:100%;flex-wrap:wrap;gap:0 20px;order:3;font-size:14.5px}.nav a:not(.btn){padding:8px 0}.nav .btn{display:none}.mcta{display:inline-block!important}.cta{padding:28px}.svc,.faq div{padding:22px}.specs{padding:4px 18px}}
+.mcta{display:none;padding:10px 16px;font-size:14.5px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.rv.in{animation:rise .6s ease-out both;animation-delay:var(--d,0ms)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv.in{animation:none}.btn{transition:none}}
 </style>
 </head>
 <body>
@@ -390,55 +344,42 @@ img.rv.in{animation-name:wipe;animation-duration:1s}
 
 <header class="top">
 <div class="wrap bar">
-<a href="#ust" style="padding: 12px 0"><img src="img/logo.png" alt="Arktelon Engineering" style="height: 38px; width: auto; display: block"></a>
+<a href="#ust" style="display: block; padding: 10px 0"><img src="img/logo-light.png" alt="Arktelon Engineering" width="530" height="170" style="height: 36px; width: auto; display: block"></a>
+<a href="#iletisim" class="btn b1 mcta">Teklif alın</a>
 <nav class="nav">
 <a href="#makine">Enjeksiyon makinesi</a>
 <a href="#hizmetler">Hizmetler</a>
 <a href="#isler">Çalışmalar</a>
 <a href="#baski">3B baskı</a>
-<a href="#iletisim" class="btn b2 cut">Teklif alın</a>
+<a href="#sss">Sorular</a>
+<a href="#iletisim" class="btn b1">Teklif alın</a>
 </nav>
 </div>
 </header>
-<main>
 
-<section id="ust" class="hero">
-<div class="wrap" style="position: relative; padding-top: 96px; padding-bottom: 150px; display: flex; flex-direction: column; gap: 36px">
-<h1 class="h1">Makineyi, kartını ve yazılımını aynı ekip tasarlar.</h1>
-<p class="lead" style="color: #3E4658">Arktelon bir mühendislik firmasıdır. Özel makineden tüketici ürününe, fikri çalışan prototipe tek elden götürür.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="#iletisim" class="btn b1 cut">Teklif alın</a>
-<a href="#makine" class="btn b2 cut">Makineyi inceleyin</a>
-</div>
-<div class="tri" style="margin-top: 28px; max-width: 900px">
-<div><strong>Makine</strong><span>Özel makine, şase ve hareket sistemleri.</span></div>
-<div><strong>Elektronik</strong><span>Kontrol kartları ve güç elektroniği.</span></div>
-<div><strong>Yazılım</strong><span>Gömülü yazılım ve ekran arayüzleri.</span></div>
+<main>
+<section id="ust" class="wrap hero">
+<div>
+<h1>Makineyi, kartını ve yazılımını aynı ekip tasarlar.</h1>
+<p>Arktelon bir mühendislik firmasıdır. Özel makineden tüketici ürününe, fikri çalışan prototipe tek elden götürür.</p>
+<div class="acts">
+<a href="#iletisim" class="btn b1">Teklif alın</a>
+<a href="#makine" class="btn b2">Makineyi inceleyin</a>
 </div>
 </div>
-<div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="shot" src="img/makine.jpg" alt="Atölye tezgâhı üzerinde Arktelon masaüstü plastik enjeksiyon makinesi" width="1536" height="1024" style="aspect-ratio: 3 / 2">
 </section>
 
-<section id="makine" class="ink slant">
-<div class="wrap" style="padding-top: 96px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 56px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<p class="dsp" style="font-size: 16px; color: #FFB020">Ana ürünümüz</p>
-<h2 class="h2">Masaüstü plastik enjeksiyon makinesi</h2>
-</div>
-<p class="lead" style="flex: 1 1 380px; color: #C6CCDA">Reçine ve metal kalıplarla çalışacak şekilde tasarlandı. 100 ile 1.000 adet arası üretimi hedefliyor; 3B yazıcıda saatler süren parçayı dakikalar içinde basar.</p>
-</div>
-<div class="stage cutimg">
-<img src="img/makine.jpg" alt="Atölye tezgâhı üzerinde Arktelon masaüstü plastik enjeksiyon makinesi">
-<div class="plate pl" aria-hidden="true"></div><div class="plate pr" aria-hidden="true"></div>
-</div>
+<section id="makine" class="sec alt">
+<div class="wrap">
+<div class="hd"><h2>Masaüstü plastik enjeksiyon makinesi</h2><p>Ana ürünümüz. Reçine ve metal kalıplarla çalışacak şekilde tasarlandı; 100 ile 1.000 adet arası üretimi hedefliyor.</p></div>
 <div class="nums">
-<div><b>18<em>ton</em></b><span>Kalıp kapama kuvveti</span></div>
-<div><b>100<em>cm³</em></b><span>Enjeksiyon hacmi</span></div>
-<div><b>2.400<em>W</em></b><span>En yüksek güç, 220 V</span></div>
-<div><b>350<em>°C</em></b><span>En yüksek sıcaklık</span></div>
+<div class="panel"><b>18<em>ton</em></b><span>Kalıp kapama kuvveti</span></div>
+<div class="panel"><b>100<em>cm³</em></b><span>Enjeksiyon hacmi</span></div>
+<div class="panel"><b>2.400<em>W</em></b><span>En yüksek güç, 220 V</span></div>
+<div class="panel"><b>350<em>°C</em></b><span>En yüksek sıcaklık</span></div>
 </div>
-<dl class="specs">
+<dl class="panel specs">
 <div><dt>Kalıp boyutu</dt><dd>240 × 340 × 200 mm</dd></div>
 <div><dt>Enjeksiyon kuvveti</dt><dd>12 ton</dd></div>
 <div><dt>Malzemeler</dt><dd>ABS, PLA, PETG, PP, PS, TPE</dd></div>
@@ -450,117 +391,109 @@ img.rv.in{animation-name:wipe;animation-duration:1s}
 <div><dt>Yazılım güncelleme</dt><dd>Wi-Fi üzerinden</dd></div>
 <div><dt>Güvenlik</dt><dd>Acil durdurma, termal koruma</dd></div>
 </dl>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-<p style="font-size: 15px; color: #AEB6C6">Değerler prototip aşamasındaki tasarım hedefleridir.</p>
-<a href="#iletisim" class="btn b1 cut">Makine bilgisi isteyin</a>
+<div class="note"><span>Değerler prototip aşamasındaki tasarım hedefleridir.</span><a href="#iletisim" class="btn b2">Makine bilgisi isteyin</a></div>
+</div>
+</section>
+
+<section id="hizmetler" class="sec">
+<div class="wrap">
+<div class="hd"><h2>Mühendislik hizmetleri</h2><p>Mekaniği, kartı ve yazılımı ayrı firmalara bölmenize gerek yok.</p></div>
+<div class="grid2">
+<article class="panel svc"><h3>Makine tasarımı</h3><p>Konveyör hatları, makaslı platformlar, öğütme ve dozajlama makineleri, helezon sistemleri, şase ve hareket sistemleri. İmalat resimleriyle teslim edilir.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="15" r="3"></circle><circle cx="19" cy="15" r="3"></circle><path d="M5 12h14M5 18h14M9 8h6v4H9z"></path></svg>Konveyör hatları</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 19h16M6 19L18 5M18 19L6 5"></path></svg>Makaslı platformlar</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16l-5 8v6H9v-6z"></path><path d="M10 21h4"></path></svg>Öğütme ve dozajlama</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M5 7l4 10M10 7l4 10M15 7l4 10"></path></svg>Helezon sistemleri</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="8"></rect><circle cx="7" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg>Şase ve hareket</li></ul></article>
+<article class="panel svc"><h3>Elektronik ve gömülü yazılım</h3><p>Kontrol kartları, motor sürücüler, redresör gibi güç elektroniği çözümleri. Gömülü yazılım, dokunmatik ekran arayüzleri ve IoT bağlantısı.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12"></rect><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"></path></svg>Kontrol kartları</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"></rect><path d="M16 12h5M19 9v6"></path></svg>Motor sürücüler</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"></path></svg>Güç elektroniği</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14"></path></svg>Gömülü yazılım</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1"></rect><path d="M9 21h6M12 17v4"></path></svg>Dokunmatik ekran</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a11 11 0 0 1 16 0M7 13.5a7 7 0 0 1 10 0"></path><circle cx="12" cy="18" r="1.5"></circle></svg>IoT bağlantısı</li></ul></article>
+<article class="panel svc"><h3>Ürün geliştirme</h3><p>Konseptten üretime uygun parçaya. Koku ve aroma cihazları, fanlar, gövde, kutu ve kapak tasarımları; plastik enjeksiyona ve sac imalata uygun detaylandırma.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10h8v11H8zM10 10V6h4v4M17 4h.01M20 6h.01M20 2h.01"></path></svg>Koku ve aroma cihazları</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"></circle><path d="M12 10V3a4 4 0 0 1 4 4zM14 12h7a4 4 0 0 1-4 4zM12 14v7a4 4 0 0 1-4-4zM10 12H3a4 4 0 0 1 4-4z"></path></svg>Fanlar</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M4 7.5l8 4.5 8-4.5M12 12v9"></path></svg>Gövde, kutu ve kapak</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h10v6H3zM13 10.5l5 1.5-5 1.5M18 5h3v14h-3zM6 9V5h4v4"></path></svg>Plastik enjeksiyon</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l7-4h11M3 13l7-4h11M3 13v4M21 9v4"></path></svg>Sac imalat</li></ul></article>
+<article class="panel svc"><h3>Mekatronik ve robotik</h3><p>Hareketli hedef sistemleri, çizim robotları, bakım robotları ve özel otomasyon. Mekanik, sürücü ve kontrol yazılımı birlikte tasarlanır.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></svg>Hareketli hedef sistemleri</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"></path></svg>Çizim robotları</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="2"></rect><path d="M12 8V4M9 13h.01M15 13h.01M2 13h3M19 13h3"></path></svg>Bakım robotları</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="6" height="6"></rect><rect x="15" y="14" width="6" height="6"></rect><path d="M9 7h9v7M6 10v7h9"></path></svg>Özel otomasyon</li></ul></article>
+<article class="panel svc"><h3>Sensör ve ölçüm sistemleri</h3><p>Tork, rüzgâr, sıcaklık ve ağırlık ölçümü için sensör gövdeleri, montaj aparatları ve sahada veri toplama elektroniği.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2"></path><path d="M17 2v4h-4"></path><circle cx="12" cy="12" r="2"></circle></svg>Tork</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"></path></svg>Rüzgâr</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"></path><path d="M12 9v7"></path></svg>Sıcaklık</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12l2 11H4z"></path><circle cx="12" cy="6" r="3"></circle></svg>Ağırlık</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16v-4M11 16V8M16 16v-6M20 16V5"></path></svg>Veri toplama</li></ul></article>
+<article class="panel svc"><h3>Isı pompası ve termal sistemler</h3><p>Isı pompalı sistem tasarımları, güneş kolektörleri, ısıtma ve soğutma çözümleri, ısı transferi hesapları.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg>Isı pompası</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path></svg>Güneş kolektörleri</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-5 1 2 2 2 3 2-1-3-1-5 0-8z"></path></svg>Isıtma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"></path></svg>Soğutma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14M15 5l3 3-3 3M20 16H6M9 13l-3 3 3 3"></path></svg>Isı transferi</li></ul></article>
+<article class="panel svc"><h3>Dikey tarım sistemleri</h3><p>Dikey sera sistemleri ve ev tipi dikey yetiştirme kabinleri. Aydınlatma, sulama, iklimlendirme ve kontrol tek tasarımda.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18M20 3v18M4 8h16M4 14h16M4 20h16M9 8V5M15 8V5M9 14v-3M15 14v-3"></path></svg>Dikey sera</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18"></rect><path d="M6 12h12M12 9V6M12 18v-3"></path></svg>Ev tipi kabin</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 4H9c0-2 0-3-1-4z"></path></svg>Aydınlatma</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"></path></svg>Sulama</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="8" rx="1"></rect><path d="M7 10h10M8 17v3M12 16v4M16 17v3"></path></svg>İklimlendirme</li></ul></article>
+<article class="panel svc"><h3>Mühendislik analizi ve raporlama</h3><p>Tork ve mukavemet hesapları, mevcut tasarımlar için teknik değerlendirme raporları ve iyileştirme önerileri.</p><ul class="tags"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18"></rect><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"></path></svg>Tork hesabı</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18M12 4v10M9 11l3 3 3-3M5 14l-2 5h4zM19 14l-2 5h4z"></path></svg>Mukavemet hesabı</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M15 3v4h4M9 12h7M9 16h7"></path></svg>Teknik rapor</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>İyileştirme önerileri</li></ul></article>
 </div>
 </div>
 </section>
 
-<section id="hizmetler" class="neo">
-<div class="wrap" style="padding-top: 112px; padding-bottom: 112px; display: flex; flex-direction: column; gap: 44px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
-<h2 class="h2" style="flex: 1 1 420px">Mühendislik hizmetleri</h2>
-<p class="lead" style="flex: 1 1 380px; color: #AEB6C6">Mekaniği, kartı ve yazılımı ayrı firmalara bölmenize gerek yok.</p>
-</div>
-<div class="acc">
-<div class="item"><div class="head"><h3 class="st">Makine tasarımı</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="15" r="3"></circle><circle cx="19" cy="15" r="3"></circle><path d="M5 12h14M5 18h14M9 8h6v4H9z"></path></svg>Konveyör hatları</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 19h16M6 19L18 5M18 19L6 5"></path></svg>Makaslı platformlar</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16l-5 8v6H9v-6z"></path><path d="M10 21h4"></path></svg>Öğütme ve dozajlama</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M5 7l4 10M10 7l4 10M15 7l4 10"></path></svg>Helezon sistemleri</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="8"></rect><circle cx="7" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg>Şase ve hareket</span></span></div><div class="body"><p>Konveyör hatları, makaslı platformlar, öğütme ve dozajlama makineleri, helezon sistemleri, şase ve hareket sistemleri. İmalat resimleriyle teslim edilir.</p><img class="cutimg" src="img/is-sera.jpg" alt="Çok katlı raflı dikey tarım tesisi ve konveyör hattı render görüntüsü"></div></div>
-<div class="item"><div class="head"><h3 class="st">Elektronik ve gömülü yazılım</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12"></rect><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"></path></svg>Kontrol kartları</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"></rect><path d="M16 12h5M19 9v6"></path></svg>Motor sürücüler</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"></path></svg>Güç elektroniği</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14"></path></svg>Gömülü yazılım</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="1"></rect><path d="M9 21h6M12 17v4"></path></svg>Dokunmatik ekran</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a11 11 0 0 1 16 0M7 13.5a7 7 0 0 1 10 0"></path><circle cx="12" cy="18" r="1.5"></circle></svg>IoT bağlantısı</span></span></div><div class="body"><p>Kontrol kartları, motor sürücüler, redresör gibi güç elektroniği çözümleri. Gömülü yazılım, dokunmatik ekran arayüzleri ve IoT bağlantısı.</p></div></div>
-<div class="item"><div class="head"><h3 class="st">Ürün geliştirme</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10h8v11H8zM10 10V6h4v4M17 4h.01M20 6h.01M20 2h.01"></path></svg>Koku ve aroma cihazları</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"></circle><path d="M12 10V3a4 4 0 0 1 4 4zM14 12h7a4 4 0 0 1-4 4zM12 14v7a4 4 0 0 1-4-4zM10 12H3a4 4 0 0 1 4-4z"></path></svg>Fanlar</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M4 7.5l8 4.5 8-4.5M12 12v9"></path></svg>Gövde, kutu ve kapak</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h10v6H3zM13 10.5l5 1.5-5 1.5M18 5h3v14h-3zM6 9V5h4v4"></path></svg>Plastik enjeksiyon</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l7-4h11M3 13l7-4h11M3 13v4M21 9v4"></path></svg>Sac imalat</span></span></div><div class="body"><p>Konseptten üretime uygun parçaya. Koku ve aroma cihazları, fanlar, gövde, kutu ve kapak tasarımları; plastik enjeksiyona ve sac imalata uygun detaylandırma.</p><img class="cutimg" src="img/urun-su.jpg" alt="Yuvarlak ekranlı dispanser ünitesi render görüntüsü"></div></div>
-<div class="item"><div class="head"><h3 class="st">Mekatronik ve robotik</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></svg>Hareketli hedef sistemleri</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"></path></svg>Çizim robotları</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="2"></rect><path d="M12 8V4M9 13h.01M15 13h.01M2 13h3M19 13h3"></path></svg>Bakım robotları</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="6" height="6"></rect><rect x="15" y="14" width="6" height="6"></rect><path d="M9 7h9v7M6 10v7h9"></path></svg>Özel otomasyon</span></span></div><div class="body"><p>Hareketli hedef sistemleri, çizim robotları, bakım robotları ve özel otomasyon. Mekanik, sürücü ve kontrol yazılımı birlikte tasarlanır.</p><img class="cutimg" src="img/is-makas.jpg" alt="Ray üzerinde makaslı hareket mekanizması render görüntüsü"></div></div>
-<div class="item"><div class="head"><h3 class="st">Sensör ve ölçüm sistemleri</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2"></path><path d="M17 2v4h-4"></path><circle cx="12" cy="12" r="2"></circle></svg>Tork</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"></path></svg>Rüzgâr</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"></path><path d="M12 9v7"></path></svg>Sıcaklık</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12l2 11H4z"></path><circle cx="12" cy="6" r="3"></circle></svg>Ağırlık</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16v-4M11 16V8M16 16v-6M20 16V5"></path></svg>Veri toplama</span></span></div><div class="body"><p>Tork, rüzgâr, sıcaklık ve ağırlık ölçümü için sensör gövdeleri, montaj aparatları ve sahada veri toplama elektroniği.</p><img class="cutimg" src="img/tile-sensor.jpg" alt="Traktör kuyruk miline takılı tork ölçüm düzeneği"></div></div>
-<div class="item"><div class="head"><h3 class="st">Isı pompası ve termal sistemler</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5"></path><path d="M18 3v4h-4M6 21v-4h4"></path></svg>Isı pompası</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"></path></svg>Güneş kolektörleri</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-5 1 2 2 2 3 2-1-3-1-5 0-8z"></path></svg>Isıtma</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"></path></svg>Soğutma</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14M15 5l3 3-3 3M20 16H6M9 13l-3 3 3 3"></path></svg>Isı transferi</span></span></div><div class="body"><p>Isı pompalı sistem tasarımları, güneş kolektörleri, ısıtma ve soğutma çözümleri, ısı transferi hesapları.</p><img class="cutimg" src="img/kolektor-lens.jpg" alt="Lensli güneş kolektörü render görüntüsü"></div></div>
-<div class="item"><div class="head"><h3 class="st">Dikey tarım sistemleri</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18M20 3v18M4 8h16M4 14h16M4 20h16M9 8V5M15 8V5M9 14v-3M15 14v-3"></path></svg>Dikey sera</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18"></rect><path d="M6 12h12M12 9V6M12 18v-3"></path></svg>Ev tipi kabin</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 4H9c0-2 0-3-1-4z"></path></svg>Aydınlatma</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"></path></svg>Sulama</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="8" rx="1"></rect><path d="M7 10h10M8 17v3M12 16v4M16 17v3"></path></svg>İklimlendirme</span></span></div><div class="body"><p>Dikey sera sistemleri ve ev tipi dikey yetiştirme kabinleri. Aydınlatma, sulama, iklimlendirme ve kontrol tek tasarımda.</p><img class="cutimg" src="img/tile-tarim.jpg" alt="Dört katlı dikey yetiştirme kabini render görüntüsü"></div></div>
-<div class="item"><div class="head"><h3 class="st">Mühendislik analizi ve raporlama</h3><span class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18"></rect><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"></path></svg>Tork hesabı</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18M12 4v10M9 11l3 3 3-3M5 14l-2 5h4zM19 14l-2 5h4z"></path></svg>Mukavemet hesabı</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M15 3v4h4M9 12h7M9 16h7"></path></svg>Teknik rapor</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"></path></svg>İyileştirme önerileri</span></span></div><div class="body"><p>Tork ve mukavemet hesapları, mevcut tasarımlar için teknik değerlendirme raporları ve iyileştirme önerileri.</p></div></div>
+<section id="isler" class="sec alt">
+<div class="wrap">
+<div class="hd"><h2>Çalışmalarımızdan</h2><p>Tarımdan ölçüm sistemlerine, farklı alanlarda tasarladığımız işlerden bazıları.</p></div>
+<div class="grid3">
+<figure class="work"><img class="shot" src="img/is-sera.jpg" alt="Çok katlı raflı dikey tarım tesisi render görüntüsü"><figcaption><strong>Dikey tarım tesisi</strong>Çok katlı üretim rafları, konveyör ve su deposu yerleşimi.</figcaption></figure>
+<figure class="work"><img class="shot" src="img/is-kabin.jpg" alt="Dikey yetiştirme kabini render görüntüsü"><figcaption><strong>Dikey yetiştirme kabini</strong>Katlı tepsiler, aydınlatma ve su hazneleri.</figcaption></figure>
+<figure class="work"><img class="shot" src="img/is-kolektor.jpg" alt="Tekerlekli şase üzerinde lensli güneş kolektörü render görüntüsü"><figcaption><strong>Lensli güneş kolektörü</strong>Çift toplayıcı hazne ve hareketli şase.</figcaption></figure>
+<figure class="work"><img class="shot" src="img/urun-su.jpg" alt="Yuvarlak ekranlı dispanser ünitesi render görüntüsü"><figcaption><strong>Dispanser üniteler</strong>Gövde ve ekran arayüzü tasarımı.</figcaption></figure>
+<figure class="work"><img class="shot" src="img/is-makas.jpg" alt="Ray üzerinde makaslı hareket mekanizması render görüntüsü"><figcaption><strong>Makaslı hareket mekanizması</strong>Ray üzerinde motorlu kaldırma ve indirme.</figcaption></figure>
+<figure class="work"><img class="shot" src="img/tile-sensor.jpg" alt="Traktör kuyruk miline takılı tork ölçüm düzeneği"><figcaption><strong>Tork ölçüm düzeneği</strong>Traktör kuyruk milinde sahada tork ölçümü.</figcaption></figure>
 </div>
 </div>
 </section>
 
-<section id="isler" class="steel slant">
-<div class="wrap" style="padding-top: 104px; padding-bottom: 112px; display: flex; flex-direction: column; gap: 52px">
-<h2 class="h2">Çalışmalarımızdan</h2>
-<div class="works">
-<figure><img class="cutimg" src="img/is-sera.jpg" alt="Çok katlı raflı dikey tarım tesisi render görüntüsü"><figcaption><strong>Dikey tarım tesisi</strong>Çok katlı üretim rafları, konveyör ve su deposu yerleşimi.</figcaption></figure>
-<figure><img class="cutimg" src="img/is-kabin.jpg" alt="Dikey yetiştirme kabini render görüntüsü"><figcaption><strong>Dikey yetiştirme kabini</strong>Katlı tepsiler, aydınlatma ve su hazneleri.</figcaption></figure>
-<figure><img class="cutimg" src="img/is-kolektor.jpg" alt="Tekerlekli şase üzerinde lensli güneş kolektörü render görüntüsü"><figcaption><strong>Lensli güneş kolektörü</strong>Çift toplayıcı hazne ve hareketli şase.</figcaption></figure>
-<figure><img class="cutimg" src="img/urun-su.jpg" alt="Yuvarlak ekranlı dispanser ünitesi render görüntüsü"><figcaption><strong>Dispanser üniteler</strong>Gövde ve ekran arayüzü tasarımı.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section id="baski" class="white">
-<div class="wrap" style="padding-top: 112px; padding-bottom: 112px; display: flex; flex-direction: column; gap: 64px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
-<h2 class="h2" style="flex: 1 1 420px">3B baskı ve 3B tarama</h2>
-<p class="lead" style="flex: 1 1 380px; color: #3E4658">Makinelerinizin ve tesislerinizin ölçekli, kesitli ve hareketli modellerini üretiyoruz. Çizim yoksa parçayı 3B tarayarak başlıyoruz.</p>
-</div>
-<img class="cutimg rv3" src="img/3b-model.jpg" alt="Masa üzerinde ışıklı cam kutu içinde pervane ve pompa minyatür modelleri" style="display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover">
-<ul class="offer">
-<li><strong>Minyatür modeller</strong><span>Makine, tesis ve üretim hattı modelleri.</span></li>
-<li><strong>Kesit modeller</strong><span>İç yapıyı gösterir, anlatımı kolaylaştırır.</span></li>
-<li><strong>Özel hediyelikler</strong><span>Işıklı cam kutuda ya da markalı kutuda.</span></li>
-<li><strong>3B tarama</strong><span>Parçanın sayısal modele aktarılması.</span></li>
+<section id="baski" class="sec">
+<div class="wrap">
+<div class="hd"><h2>3B baskı ve 3B tarama</h2><p>Makinelerinizin ve tesislerinizin ölçekli, kesitli ve hareketli modellerini üretiyoruz. Çizim yoksa parçayı 3B tarayarak başlıyoruz.</p></div>
+<div class="split">
+<img class="shot" src="img/3b-model.jpg" alt="Masa üzerinde ışıklı cam kutu içinde pervane ve pompa minyatür modelleri" style="aspect-ratio: 16 / 10">
+<ul class="list">
+<li><strong>Minyatür modeller</strong>Makine, tesis ve üretim hattı modelleri.</li>
+<li><strong>Kesit modeller</strong>İç yapıyı gösterir, anlatımı kolaylaştırır.</li>
+<li><strong>Özel hediyelikler</strong>Işıklı cam kutuda ya da markalı kutuda.</li>
+<li><strong>3B tarama</strong>Parçanın sayısal modele aktarılması.</li>
 </ul>
-<div class="two">
-<div class="stick"><h3 style="font-size: clamp(22px, 2.4vw, 32px); line-height: 1.1">Üretim yolumuz</h3><p style="font-size: 15.5px; line-height: 1.6; color: #3E4658; padding-top: 12px; max-width: 320px">Sipariş onayından teslimata dokuz adım.</p></div>
-<ol class="line">
-<li><b><i>1</i>Teknik ön inceleme</b><span>Çizim, teknik veri veya fotoğraflarınız incelenir; geometrik ve boyutsal analiz yapılır.</span></li>
-<li><b><i>2</i>Üretim ve tasarım planı</b><span>Gereksinim haritası ve ilk taslaklar; en uygun yazıcı türü ve kapasite belirlenir.</span></li>
-<li><b><i>3</i>Malzeme ve renk</b><span>Özel filament ve bağlayıcılarla orijinale göre %95’e varan renk doğruluğu.</span></li>
-<li><b><i>4</i>Mikro detaylandırma</b><span>Küçük ölçekte kaybolan detaylar yeniden çizilir; nozul ve ayarlar kalibre edilir.</span></li>
-<li><b><i>5</i>Elektronik ve hareket</b><span>Hareketli parçaların mekaniği ve elektroniği gövdeye gizlenerek yerleştirilir.</span></li>
-<li><b><i>6</i>Üretim öncesi baskı</b><span>Model parçalara bölünür; test baskıları alınır ve en kusursuz olanı seçilir.</span></li>
-<li><b><i>7</i>Yüzey işlemi ve montaj</b><span>Zımpara, ısıl işlem, polisaj, hassas boyama, marka işaretleri ve montaj.</span></li>
-<li><b><i>8</i>Kaplama ve onay</b><span>Koruyucu kaplama, teşhir standına yerleştirme ve son görsel onayınız.</span></li>
-<li><b><i>9</i>Güvenli teslimat</b><span>Darbeye dayanıklı ambalaj ve uygun lojistikle adresinize teslim.</span></li>
-</ol>
 </div>
-</div>
-</section>
-
-<section class="navy">
-<div class="wrap" style="padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 40px">
-<h2 class="h2">Bir proje nasıl ilerler</h2>
-<ol class="flow">
-<li><b>Keşif</b><span>İhtiyaç, kısıtlar ve bütçe netleşir. Şartname ve iş planı çıkar.</span></li>
-<li><b>Tasarım</b><span>3B model, devre şeması ve yazılım mimarisi paralel ilerler.</span></li>
-<li><b>Prototip ve test</b><span>Çalışan prototip üretilir, sahada denenir, tasarım düzeltilir.</span></li>
-<li><b>Üretime hazırlık</b><span>İmalat resimleri, malzeme listesi ve kaynak kod teslim edilir.</span></li>
+<h3 class="sub">Üretim yolumuz</h3>
+<ol class="grid3">
+<li class="panel step"><i>1. adım</i><b>Teknik ön inceleme</b><span>Çizim, teknik veri veya fotoğraflarınız incelenir; geometrik ve boyutsal analiz yapılır.</span></li>
+<li class="panel step"><i>2. adım</i><b>Üretim ve tasarım planı</b><span>Gereksinim haritası ve ilk taslaklar; en uygun yazıcı türü ve kapasite belirlenir.</span></li>
+<li class="panel step"><i>3. adım</i><b>Malzeme ve renk</b><span>Özel filament ve bağlayıcılarla orijinale göre %95’e varan renk doğruluğu.</span></li>
+<li class="panel step"><i>4. adım</i><b>Mikro detaylandırma</b><span>Küçük ölçekte kaybolan detaylar yeniden çizilir; nozul ve ayarlar kalibre edilir.</span></li>
+<li class="panel step"><i>5. adım</i><b>Elektronik ve hareket</b><span>Hareketli parçaların mekaniği ve elektroniği gövdeye gizlenerek yerleştirilir.</span></li>
+<li class="panel step"><i>6. adım</i><b>Üretim öncesi baskı</b><span>Model parçalara bölünür; test baskıları alınır ve en kusursuz olanı seçilir.</span></li>
+<li class="panel step"><i>7. adım</i><b>Yüzey işlemi ve montaj</b><span>Zımpara, ısıl işlem, polisaj, hassas boyama, marka işaretleri ve montaj.</span></li>
+<li class="panel step"><i>8. adım</i><b>Kaplama ve onay</b><span>Koruyucu kaplama, teşhir standına yerleştirme ve son görsel onayınız.</span></li>
+<li class="panel step"><i>9. adım</i><b>Güvenli teslimat</b><span>Darbeye dayanıklı ambalaj ve uygun lojistikle adresinize teslim.</span></li>
 </ol>
 </div>
 </section>
 
-<section id="sss">
-<div class="wrap" style="padding-top: 104px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 40px">
-<h2 class="h2">Sık sorulan sorular</h2>
-<div class="faq">
-<div><h3>Arktelon hangi hizmetleri veriyor?</h3><p>Makine tasarımı, elektronik ve gömülü yazılım, ürün geliştirme, mekatronik ve robotik, sensör ve ölçüm sistemleri, ısı pompası ve termal sistemler, dikey tarım sistemleri, mühendislik analizi, 3B baskı ve 3B tarama hizmetleri veriyor.</p></div>
-<div><h3>Masaüstü plastik enjeksiyon makinesinin özellikleri neler?</h3><p>18 ton kalıp kapama kuvveti, 100 cm³ enjeksiyon hacmi, 220 V beslemede en fazla 2.400 W güç ve 350 °C en yüksek sıcaklık. Kalıp boyutu 240 × 340 × 200 mm. Değerler prototip aşamasındaki tasarım hedefleridir.</p></div>
-<div><h3>Makine hangi kalıplarla ve malzemelerle çalışır?</h3><p>Reçine ve metal kalıplarla çalışacak şekilde tasarlandı ve 100 ile 1.000 adet arası üretimi hedefliyor. ABS, PLA, PETG, PP, PS ve TPE malzemeler için tasarlandı.</p></div>
-<div><h3>3B baskı ve 3B tarama hizmeti nasıl işliyor?</h3><p>Çizim, teknik veri veya fotoğrafla başlıyoruz; çizim yoksa parçayı 3B tarıyoruz. Teknik ön incelemeden güvenli teslimata dokuz adımda minyatür, kesit ve hareketli modeller üretiyoruz.</p></div>
-<div><h3>Arktelon nerede?</h3><p>GTÜ Teknopark No: 29, Gebze / Kocaeli adresinde.</p></div>
-<div><h3>Arktelon’dan nasıl teklif alırım?</h3><p>Projenizi anlatan bir eskiz, fotoğraf ya da birkaç cümleyi info@arktelon.com adresine gönderin ya da arktelon.com sayfasındaki iletişim bölümünü kullanın.</p></div>
-</div>
-<div><a href="#iletisim" class="btn b1 cut">Teklif alın</a></div>
+<section class="sec alt">
+<div class="wrap">
+<div class="hd"><h2>Bir proje nasıl ilerler</h2><p>İlk görüşmeden teslimata dört adım.</p></div>
+<ol class="grid4">
+<li class="panel step"><i>1. adım</i><b>Keşif</b><span>İhtiyaç, kısıtlar ve bütçe netleşir. Şartname ve iş planı çıkar.</span></li>
+<li class="panel step"><i>2. adım</i><b>Tasarım</b><span>3B model, devre şeması ve yazılım mimarisi paralel ilerler.</span></li>
+<li class="panel step"><i>3. adım</i><b>Prototip ve test</b><span>Çalışan prototip üretilir, sahada denenir, tasarım düzeltilir.</span></li>
+<li class="panel step"><i>4. adım</i><b>Üretime hazırlık</b><span>İmalat resimleri, malzeme listesi ve kaynak kod teslim edilir.</span></li>
+</ol>
 </div>
 </section>
 
-<section id="iletisim" class="blue">
-<div class="wrap" style="padding-top: 112px; padding-bottom: 112px; display: flex; flex-direction: column; gap: 32px">
-<h2 class="h2">Aklınızdaki makineyi konuşalım.</h2>
-<p class="lead" style="color: #EAF0FF">Bir eskiz, bir fotoğraf ya da birkaç cümle yeterli. Fizibiliteyi ve yol haritasını birlikte çıkaralım.</p>
-<div><a href="mailto:info@arktelon.com" class="mail">info@arktelon.com</a></div>
-<p style="font-size: 16px; line-height: 1.7; color: #EAF0FF">GTÜ Teknopark No: 29, Gebze / Kocaeli</p>
+<section id="sss" class="sec">
+<div class="wrap">
+<div class="hd"><h2>Sık sorulan sorular</h2></div>
+<div class="grid2 faq">
+<div class="panel"><h3>Arktelon hangi hizmetleri veriyor?</h3><p>Makine tasarımı, elektronik ve gömülü yazılım, ürün geliştirme, mekatronik ve robotik, sensör ve ölçüm sistemleri, ısı pompası ve termal sistemler, dikey tarım sistemleri, mühendislik analizi, 3B baskı ve 3B tarama hizmetleri veriyor.</p></div>
+<div class="panel"><h3>Masaüstü plastik enjeksiyon makinesinin özellikleri neler?</h3><p>18 ton kalıp kapama kuvveti, 100 cm³ enjeksiyon hacmi, 220 V beslemede en fazla 2.400 W güç ve 350 °C en yüksek sıcaklık. Kalıp boyutu 240 × 340 × 200 mm. Değerler prototip aşamasındaki tasarım hedefleridir.</p></div>
+<div class="panel"><h3>Makine hangi kalıplarla ve malzemelerle çalışır?</h3><p>Reçine ve metal kalıplarla çalışacak şekilde tasarlandı ve 100 ile 1.000 adet arası üretimi hedefliyor. ABS, PLA, PETG, PP, PS ve TPE malzemeler için tasarlandı.</p></div>
+<div class="panel"><h3>3B baskı ve 3B tarama hizmeti nasıl işliyor?</h3><p>Çizim, teknik veri veya fotoğrafla başlıyoruz; çizim yoksa parçayı 3B tarıyoruz. Teknik ön incelemeden güvenli teslimata dokuz adımda minyatür, kesit ve hareketli modeller üretiyoruz.</p></div>
+<div class="panel"><h3>Arktelon nerede?</h3><p>GTÜ Teknopark No: 29, Gebze / Kocaeli adresinde.</p></div>
+<div class="panel"><h3>Arktelon’dan nasıl teklif alırım?</h3><p>Projenizi anlatan bir eskiz, fotoğraf ya da birkaç cümleyi info@arktelon.com adresine gönderin ya da arktelon.com sayfasındaki iletişim bölümünü kullanın.</p></div>
+</div>
 </div>
 </section>
 
+<section id="iletisim" class="sec alt">
+<div class="wrap">
+<div class="panel cta">
+<div>
+<h2>Aklınızdaki makineyi konuşalım.</h2>
+<p>Bir eskiz, bir fotoğraf ya da birkaç cümle yeterli. Fizibiliteyi ve yol haritasını birlikte çıkaralım.</p>
+<address>GTÜ Teknopark No: 29, Gebze / Kocaeli</address>
+</div>
+<a href="mailto:info@arktelon.com" class="btn b1">info@arktelon.com</a>
+</div>
+</div>
+</section>
 </main>
 
-<footer class="ink">
-<div class="wrap" style="padding-top: 24px; padding-bottom: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 14px; color: #AEB6C6">
-<span>© 2026 Arktelon Engineering</span>
-<span>arktelon.com</span>
-</div>
+<footer class="foot">
+<div class="wrap"><span>© 2026 Arktelon Engineering</span><span>arktelon.com</span></div>
 </footer>
 
 </div>
@@ -568,7 +501,7 @@ img.rv.in{animation-name:wipe;animation-duration:1s}
 (function(){
 var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
 if(!mq.matches&&'IntersectionObserver' in window){
-var groups=['.h1','.lead','.h2','.tri div','.nums div','.specs div','.item','.works figure img','.works figcaption','.offer li','.line li','.flow li','.mail','.body img','.rv3','.faq > div'];
+var groups=['.hd','.hero > div','.hero > img','.panel','.work','.split','.sub'];
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px 12% 0px',threshold:0});
 var seen=[];
 groups.forEach(function(sel){Array.prototype.forEach.call(document.querySelectorAll(sel),function(el){
